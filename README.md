@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Karan
 
-<!--
-**karan-agarwal17/karan-agarwal17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Forward Deployed Engineer at Woflow in New York. I take AI agents from a customer's first conversation to production.
 
-Here are some ideas to get you started:
+**What I work on**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Agents that plug into the tools a business already runs on
+- Evals: simulated customers and LLM judges that test agents before each release
+- Vision and document pipelines
+
+**Stack:** TypeScript, Python, React, Next.js, Node.js, PostgreSQL, AWS, LangGraph, LangSmith
+
+Most of my work is in private repos. Reach me on [LinkedIn](https://www.linkedin.com/in/agarwal-karan/).
